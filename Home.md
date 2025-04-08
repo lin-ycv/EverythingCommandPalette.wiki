@@ -1,6 +1,6 @@
 <div align="center">
 
-# ![](https://rawcdn.githack.com/lin-ycv/EverythingCommandPalette/85bd13109b06544445a1d6552f99261988cd2a2a/EverythingCmdPal/Assets/EverythingPT.svg) EverythingCommandPalette Wiki
+# ![](https://rawcdn.githack.com/lin-ycv/EverythingCommandPalette/85bd13109b06544445a1d6552f99261988cd2a2a/EverythingCmdPal/Assets/EverythingPT.svg) Everything Command Palette Wiki
 
 </div>
 
