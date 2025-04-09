@@ -3,8 +3,6 @@ If you want to develop a feature or fix a bug for this project, you'll need to f
 ### Prerequisites
 
 - [Visual Studio (VS)](https://visualstudio.microsoft.com/downloads/) 2022 Community Edition (or higher)
-  - `.NET desktop development` needs to be installed
-  - `Windows 10 SDK` and/or `Windows 11 SDK`
 
 ### VS Solution Setup
 
@@ -31,7 +29,7 @@ If you want to generate a app package, use `Pack` or `Publish -> Create App Pack
 
 This is the recommended method, as VS Resource Explorer makes it easy to cross-compare the value you are editing. However, it does require you to install VS.
 
-1. Clone just EPT repo
+1. Clone ECP repo
 2. Skip step 2 if you're editing a pre-existing translation
     - Duplicate `Resources.resx` in Properties folder and rename to `Resource.(Locale code).resx`
         - ie: `Resources.zh-tw.resx`

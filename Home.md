@@ -9,7 +9,7 @@ ECP adds the ability to search the computer for files and folders using [Everyth
 
 ## Prerequisites
 
-The following programs needs to be installed and running to use EPT
+The following programs needs to be installed and running to use ECP
 
 - [PowerToys](https://learn.microsoft.com/en-us/windows/powertoys/install)
   - CmdPal is part of PT starting v0.90.0
