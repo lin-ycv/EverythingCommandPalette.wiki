@@ -25,21 +25,18 @@ The following programs needs to be installed and running to use ECP
     - [PowerToys](https://apps.microsoft.com/detail/xp89dcgq3k6vld) and [Everything](https://www.voidtools.com/downloads/) needs to be installed separately
 2) [Chocolatey](https://chocolatey.org/install) : `choco install everythingcmdpal`
     - Chocolatey needs to be installed separately
-    - Chocolatey package updates pretty fast
-    - Only published x64, [not ARM64](https://github.com/chocolatey/choco/issues/1803)
-    - Chocolately dependencies will only check for `Everything 1.4`
-      > PowerToys: `choco install powertoys`
+    - Dependencies needs to be installed separatey:
+      > PowerToys: `choco install powertoys`  
+      > Everything: `choco install everything`
 3) [Scoop](https://scoop.sh/) : `scoop bucket add extras | scoop install extras/everything-CmdPal`
     - Scoop needs to be installed separately
-    - Scoop package updates pretty fast
-    - Autodetects x64 or ARM64
     - Dependencies are only listed as suggestions, needs to be installed separately
       > PowerToys: `scoop bucket add extras | scoop install extras/powertoys`  
       > Everything: `scoop bucket add extras | scoop install extras/everything` OR `scoop bucket add versions | scoop install versions/everything-alpha`
 4) [WinGet](https://github.com/microsoft/winget-cli/releases/latest) : `winget install lin-ycv.EverythingCmdPal`
     - WinGet comes preinstalled with Windows 11 and Windows 10 version 1809+
-    - **WinGet package updates require review, newest version usually requires a few days after release before becoming available.**
-    - PowerToys is listed as a dependency, but Everything needs to be installed seperately
+    - Dependencies needs to be installed seperately:
+      > PowerToys: `winget install Microsoft.PowerToys`  
       > Everything: `winget install voidtools.everything` OR `winget install voidtools.everything.alpha`
 5) [App Package](https://github.com/lin-ycv/EverythingCommandPalette/releases/latest) (MSIX) :
     - [Powertoys](https://learn.microsoft.com/en-us/windows/powertoys/install) and [Everything](https://www.voidtools.com/downloads/) needs to be installed separately
