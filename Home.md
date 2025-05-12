@@ -27,7 +27,7 @@ The following programs needs to be installed and running to use ECP
     - Chocolatey needs to be installed separately
     - Dependencies needs to be installed separatey:
       > PowerToys: `choco install powertoys`  
-      > Everything: `choco install everything`
+      > Everything: `choco install everything` OR `choco install everything-development`
 3) [Scoop](https://scoop.sh/) : `scoop bucket add extras | scoop install extras/everything-CmdPal`
     - Scoop needs to be installed separately
     - Dependencies are only listed as suggestions, needs to be installed separately
