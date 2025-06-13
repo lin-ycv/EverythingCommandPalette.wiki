@@ -23,12 +23,14 @@ The following programs needs to be installed and running to use ECP
 
 1) [MS Store](https://apps.microsoft.com/detail/9N2DRHJ970D9)
     - [PowerToys](https://apps.microsoft.com/detail/xp89dcgq3k6vld) and [Everything](https://www.voidtools.com/downloads/) needs to be installed separately
-2) [Chocolatey](https://chocolatey.org/install) : `choco install everythingcmdpal`
+2) ~~[Chocolatey](https://chocolatey.org/install) : `choco install everythingcmdpal`~~
+    - ******Compatibility issue with Choco's verification test environment prevents ECP from being approved.******
     - Chocolatey needs to be installed separately
     - Dependencies needs to be installed separatey:
       > PowerToys: `choco install powertoys`  
       > Everything: `choco install everything` OR `choco install everything-development`
-3) [Scoop](https://scoop.sh/) : `scoop bucket add extras | scoop install extras/everything-CmdPal`
+3) ~~[Scoop](https://scoop.sh/) : `scoop bucket add extras | scoop install extras/everything-CmdPal`~~
+    - ******Scoop maintainer seems reluctant to accept package submission******
     - Scoop needs to be installed separately
     - Dependencies are only listed as suggestions, needs to be installed separately
       > PowerToys: `scoop bucket add extras | scoop install extras/powertoys`  
